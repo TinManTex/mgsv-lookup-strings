@@ -1,8 +1,10 @@
 a
 afv_ph_impact
+afv_speed
 ai
 ai_f
 ai_m
+alert_level
 ambient_volume
 anonymouslobe
 arm_ground_l
@@ -15,6 +17,7 @@ bab
 background
 bathroom
 bg_afgh_24hours
+bg_common
 bgm_afgh
 bgm_alert
 bgm_bkds_intro
@@ -25,10 +28,17 @@ bgm_bkgbs_outro_lose
 bgm_bkgbs_outro_win
 bgm_caution
 bgm_common
+bgm_default
+bgm_e20050
+bgm_e20070
 bgm_evasion
+bgm_freeplay
+bgm_gz
 bgm_gz_common
 bgm_intro
 bgm_mafr
+bgm_mg
+bgm_mg2
 bgm_mga_intro
 bgm_mga_outro_lose
 bgm_mga_outro_win
@@ -46,29 +56,36 @@ bgm_mtbs
 bgm_mtbs_phase
 bgm_outro_lose
 bgm_outro_win
+bgm_phase
 bgm_phase_life
 bgm_phase_state
 bgm_pn_intro
 bgm_pn_outro_lose
 bgm_pn_outro_win
+bgm_rising
 bgm_s10010
 bgm_s10020
 bgm_s10030
 bgm_s10040
+bgm_s10041
 bgm_s10044
+bgm_s10045
 bgm_s10050
 bgm_s10052
 bgm_s10054
 bgm_s10070
 bgm_s10080
 bgm_s10081
+bgm_s10085
 bgm_s10086
 bgm_s10090
 bgm_s10091
 bgm_s10093
 bgm_s10100
 bgm_s10110
+bgm_s10115
 bgm_s10120
+bgm_s10121
 bgm_s10130
 bgm_s10140
 bgm_s10150
@@ -85,6 +102,7 @@ bgm_sn_outro_lose
 bgm_sn_outro_win
 bgm_sneak
 bgm_stop_all
+bgm_theme
 bgm_zoe_intro
 bgm_zoe_outro_lose
 bgm_zoe_outro_win
@@ -833,6 +851,7 @@ cago1000_131010
 cago1000_141010
 camera_fps
 categories
+caution_level
 cdtk2000_101010
 cdtk4000_101010
 cdtk4000_111010
@@ -2323,7 +2342,10 @@ comr5000_1f1010
 comr5000_1g1010
 comr5000_1h1010
 comr5000_1i1010
+conc_wet
 condition
+condition_demo
+condition_reaction
 cop
 cough_01
 cough_02
@@ -3000,8 +3022,10 @@ ctg0010_0030
 ctg0010_0040
 ctg0010_0050
 cutscene_common
+cutscene_state
 cypr_day
 cypr_title
+danger
 dd_chico
 dd_chsol
 dd_codetalker
@@ -3174,7 +3198,10 @@ dead1000_091151
 dead1000_091152
 dead1000_107278
 dead1000_107279
+decoy_power
+demo_bus
 domination_capture_ratio
+door_impact
 doppler
 dpat1000_101010
 dpat1000_111010
@@ -3261,6 +3288,7 @@ ene_d
 ene_d_af
 ene_d_fml
 ene_d_ru
+ened
 enemy
 enq_gonyo
 enq_gonyo2
@@ -3269,6 +3297,11 @@ enqla0010_02
 enqla0010_03
 enqla0010_04
 enqla0020_01
+env bg
+env demo
+env music
+env radio
+env sfx
 env_3d_afgh_fort_cave
 env_3d_afgh_powp_dock
 env_3d_afgh_remn_ruin
@@ -3388,6 +3421,7 @@ env_e20020
 env_e20020_99_situation
 env_e20030
 env_e20030_99_situation
+env_e20040
 env_e20040_00_cliff
 env_e20040_01_mud
 env_e20040_02_conc
@@ -3397,6 +3431,7 @@ env_e20040_05_wall
 env_e20040_99_situation
 env_e20050
 env_e20050_99_situation
+env_e20060
 env_e20060_99_situation
 env_e20060_center
 env_e20070
@@ -3472,6 +3507,7 @@ env_mafr_ssd_forest
 env_mafr_tunnel
 env_mafr_water
 env_mbqf
+env_mist
 env_mist_thick
 env_mist_weak
 env_mtbs_cnst
@@ -3486,6 +3522,7 @@ env_mtbs_room_normal
 env_mtbs_situation
 env_mtbs_uq0030_u
 env_mtbs_valley
+env_off
 env_para_storm
 env_para_storm_end
 env_paz
@@ -3503,6 +3540,25 @@ epow1000_099070
 epow1000_101010
 epow1000_103701
 epow1000_103702
+esr_cdtk
+esr_comr
+esr_dead
+esr_dsne
+esr_flst
+esr_fsam
+esr_hlpp
+esr_hmfc
+esr_klpr
+esr_klpw
+esr_kzrq
+esr_lqrq
+esr_qgon
+esr_qtrc
+esr_rsrb
+esr_sand
+esr_shrn
+esr_sltr
+esr_svhy
 evb010
 evb030
 evb040
@@ -3872,6 +3928,7 @@ foot_ground_r
 foot_leave_l
 foot_leave_r
 fox_die
+frame_ssd
 frer1000_100152
 frer1000_100153
 frer1000_100154
@@ -4836,6 +4893,8 @@ fsaml000_1r1010
 fsaml000_1s1010
 fsamm000_101010
 gameover
+gameover_bus
+gameover_result
 gen8_ext
 gen8_int_l
 gen8_int_m
@@ -4915,6 +4974,7 @@ gmov3000_161110
 gmov3000_171110
 gmov3000_181110
 gmov3000_191110
+gntn_power
 goodluck
 grbb0y10_141010
 grbb0y10_151010
@@ -5010,6 +5070,7 @@ gruga000_181010
 gruga000_191010
 gruga000_1a1010
 gruga000_1b1010
+gz_endroll
 gz_title
 hasl0z00_101010
 hasl0z00_111010
@@ -5166,6 +5227,8 @@ hasl1000_261010
 hec0010
 hec0020
 height
+heli_fall
+heli_height
 hen0010
 hen0020
 hideo
@@ -5481,6 +5544,7 @@ hostage_c
 hostage_c_fml
 hostage_d
 hostage_d_fml
+hostage_hideo
 hq_a_af
 hq_a_ru
 hqc
@@ -5506,6 +5570,7 @@ infc1000_151010
 infc1000_161010
 infc1000_171010
 ingame
+ingame_seth
 init
 injured
 int
@@ -6325,11 +6390,13 @@ kzrq9000_1j1010
 kzrqa000_101010
 kzrqa000_111010
 kzrqa000_121010
+last_damage
 level_1
 level_2
 level_3
 lfe
 listen
+lobby
 logo
 lqrq1000_101010
 lqrq1000_101390
@@ -6435,13 +6502,17 @@ lqrq4400_1c1010
 lqrq4400_1d1010
 lqrq4400_1e1010
 lqrq4400_1f1010
+main_bus
 mammalpod
 manual
 master audio bus
 master motion bus
 master secondary bus
+mbqf_door
+me
 mechanic
 meters_pitch
+mgo_custom
 mgrg1000_101010
 mgrg1000_111010
 mgrg1000_121010
@@ -6754,9 +6825,14 @@ mgs16000_181010
 mgs16000_191010
 miller
 minority_casualties
+mission_outro
 mission_title
 mist
+mist_normal
+mist_weak
+mtbs_sea
 music
+music bus
 music_main_bus
 music_system_bus
 mute
@@ -6791,6 +6867,27 @@ nzwg1000_102973
 obstruction_rtpc
 occlusion_rtpc
 ocelot
+opr_cdtk
+opr_comn
+opr_comr
+opr_dead
+opr_dsne
+opr_flst
+opr_fsam
+opr_grbb
+opr_hlpp
+opr_hmfc
+opr_klpr
+opr_klpw
+opr_lqrq
+opr_qgon
+opr_qtrc
+opr_rsrb
+opr_sand
+opr_shrn
+opr_sltr
+opr_svhy
+opr_tank
 original
 osaka010
 p10_000010
@@ -7008,9 +7105,11 @@ p51_070300_0080
 p51_070310_0011
 p51_080020
 pab
+paperbag
 passage
 pause
 pause_all
+pause_music
 paz
 paz0010
 paz0050
@@ -7631,11 +7730,13 @@ play_ssd_jingle_wv_end
 play_ssd_jingle_wv_rise
 play_sys_change_01
 play_sys_cursor_01
+play_test
 play_test_sfx_s_enemytag01
 play_truck_transfer
 play_wave_loop
 playdead
 player
+player_direction
 plc0010_1
 plc0010_4
 plc0010_5
@@ -7847,6 +7948,7 @@ plw0090_2
 plw0090_3
 plw0090_4
 pm-
+postfire
 powh_0010
 powh_0020
 powh_0030
@@ -8808,8 +8910,10 @@ qtrc2000_121010
 quiet
 radio
 radio_all
+radio_eff
 radiodrama
 rain_volume
+rainfall
 rattle_suit
 rattle_weapon
 rdmd1000_101010
@@ -8972,6 +9076,7 @@ resu1000_108313
 resu1000_108316
 result
 resume_all
+resume_music
 reward
 rgmb2000_101010
 rgmb2000_111010
@@ -9631,6 +9736,36 @@ rtcs5000_101410
 rtcs5000_101510
 rtcs5000_101610
 rtcs5000_101710
+rtr_btgr
+rtr_cdtk
+rtr_comn
+rtr_comr
+rtr_dead
+rtr_dsne
+rtr_flst
+rtr_fsam
+rtr_grbb
+rtr_hlpp
+rtr_hmfc
+rtr_infc
+rtr_intq
+rtr_klpr
+rtr_klpw
+rtr_kzrq
+rtr_lqrq
+rtr_qgon
+rtr_qtrc
+rtr_rsrb
+rtr_sand
+rtr_shrn
+rtr_sltr
+rtr_svhy
+rtr_tank
+s10020_vox
+s10030_vox
+s10035_timeup
+s10035_vox
+s10040_vox
 salute0040
 salute0050
 salute0060
@@ -9972,6 +10107,7 @@ set_switch_mission_sn_follow
 set_switch_mission_sn_follow_normal
 setgettingoutenabled
 seth
+sfx bus
 sfx_a_afgh_book001_vrtn003
 sfx_a_afgh_bskt001
 sfx_a_afgh_bskt001_roll
@@ -10125,6 +10261,7 @@ sfx_a_wood_chair_hit
 sfx_a_wood_chair2_hit
 sfx_afc0_jungle
 sfx_c_explosion_heli
+sfx_common
 sfx_cuba
 sfx_dummy_for_eff
 sfx_e_bioroid_burn
@@ -10856,6 +10993,7 @@ sfx_s_waveend_plasma
 sfx_s_whiteout_eerrie
 sfx_stinger_subobjective
 sfx_sva0_savannah
+sfx_thunder
 sfx_ui_disc_dropped
 sfx_ui_disc_reset
 sfx_ui_document_scan_complete
@@ -11051,6 +11189,7 @@ shks6000_1e1010
 shks6000_1f1010
 shks6000_1g1010
 shks6000_1h1010
+shot_reaction
 shot_sleep01
 shot_sleep02
 shoulder
@@ -11572,6 +11711,7 @@ snak_down_normal_01
 snak_groan_normal_01
 snak_up_loud_01
 snak_up_normal_01
+snake_life
 sneeze
 snes1000_101010
 snes1000_111010
@@ -11704,8 +11844,10 @@ ssd_bgm_tape
 ssd_bgm_title
 ssd_preset_radio
 standard combat fatigues (steel grey).
+state_common
 state_g_okb_walk_talk
 state_s_intermission_int
+stop_all
 stop_bgm_afgh_mission_escape
 stop_bgm_common_gameover
 stop_bgm_common_gameover_extreme
@@ -12170,6 +12312,7 @@ svhy1000_104400
 svhy1000_104401
 svhy1000_104402
 svhy4000_1u1010
+sys_resident
 system_se_bank_01
 system_se_bank_02
 system_state
@@ -12254,6 +12397,7 @@ tank2000_861010
 tank2000_871010
 tape_bus
 tape_state
+telephone
 test_fire
 tomb6000_101010
 tomb6000_111010
@@ -12510,8 +12654,25 @@ vox_soldier_atbase
 vox_tpp_common
 vox_zmb
 w_ar00
+w_ar01
+w_ar02
 w_gl00
+w_hg00
+w_hg01
+w_hg06
+w_hg10
+w_mg01
+w_ms00
 w_ms02
+w_sg01
+w_sg03
+w_sg04
+w_sm00
+w_sm01
+w_sm02
+w_sr00
+w_sr01
+w_sr02
 water
 wind_direction
 wind_volume
