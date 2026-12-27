@@ -6,7 +6,7 @@ Hashing is used a lot to generate smaller numeric representations of strings to 
 
 The fox engine uses different hashing functions for different purposes.
 
-It mostly uses CityHash with seeds.
+It mostly uses CityHash (version 1.0.3) with seeds.
 
 The main ones so far are
 StrCode32 - used in lua, langIds, and in GZ as part of the file name hashing??
